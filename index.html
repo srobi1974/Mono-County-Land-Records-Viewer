@@ -185,7 +185,7 @@ const DEFS=[
  {key:"Assessment Maps",id:"ad",file:"ad",label:"Assessment Maps",tag:p=>`AMB ${p.BOOK}/${p.PAGE}`,title:p=>p.TITLE,on:true},
  {key:"GLO Index Cards",id:"gc",file:"gc",label:"GLO Index Cards",tag:p=>`Card ${p.TWP}`,title:p=>`${p.N_LINES} line${p.N_LINES==1?"":"s"} · ${p.YR_FIRST||"?"}–${p.YR_LAST||"?"} · ${(p.SURVEYORS||"").split(", ").slice(0,3).join(", ")}${(p.SURVEYORS||"").split(", ").length>3?"…":""}`,on:true,outline:true},
  {key:"GLO Field Notes",id:"fn",file:"fn",label:"GLO Field Notes",tag:p=>`FN ${(p.VOLUME||"").replace(/^R\s*/,"")}-${String(p.PAGE||"").split("-")[0]}`,title:p=>`${p.TWP} · ${p.SURVEYOR||"?"} · ${p.YEAR||""}${p.SURV_TYPE?" · "+p.SURV_TYPE:""}`,on:true},
- {key:"Misc. Maps",id:"mi",file:"mi",label:"Misc. Maps",tag:p=>p.MAP_NUM?p.MAP_NUM.replace("HPSCANNER","Scan "):(p.MAP_TYPE==="Road file"?"Road file":(p.MAP_TYPE||"Misc")),title:p=>`${p.TITLE}${p.REC_DATE?" · "+p.REC_DATE:""}`,on:true},
+ {key:"Misc. Documents",id:"mi",file:"mi",label:"Misc. Documents",tag:p=>p.MAP_NUM?p.MAP_NUM.replace("HPSCANNER","Scan "):(p.MAP_TYPE==="Road file"?"Road file":(p.MAP_TYPE||"Misc")),title:p=>`${p.TITLE}${p.REC_DATE?" · "+p.REC_DATE:""}`,on:true},
  {key:"Easements",id:"es",file:"es",label:"Easements",tag:p=>p.DOC_NUM,title:p=>`${p.DOC_TYPE==="Easement"?"Easement":(p.DOC_TYPE||"Deed")}${p.PURPOSE?" · "+p.PURPOSE:""}${p.GRANTEE?" · "+p.GRANTEE:""}`,on:true},
  {key:"GLO Land Records",id:"gl",file:"gl",label:"GLO Plats",tag:p=>`GLO ${p.TOWNSHIP} ${p.RANGE}${p.PLAT_NO&&p.PLAT_NO!=="0501"?" #"+(+p.PLAT_NO.slice(2)):""}`,title:p=>`${p.PLAT_TYPE} · ${(p.APPROVED||p.ACCEPTED||p.SURV_DATES||"").slice(0,4)} · Secs ${p.SECTIONS}`,on:true,outline:true},
 ];
