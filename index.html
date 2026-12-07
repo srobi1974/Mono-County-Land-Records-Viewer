@@ -18,15 +18,15 @@
 :root{
   --bg:#f4f4f4; --panel:#ffffff; --ink:#222222; --muted:#5a5f5e; --rule:#dddddd; --grid:#b8bebb; --road:#a3aaa7; --parcel:#7f8884;
   --accent:#0a534b; --brand:#0a534b; --brand-ink:#ffffff; --sand:#ede7dd;
-  --mb:#c2571a; --pm:#1f5f8b; --rs:#7a3a96; --tm:#2a7a46; --ct:#b8860b; --cr:#c0262d; --fc:#2e7d32; --mm:#c71585; --sh:#8a5a1f; --ll:#b03a6e; --cc:#a3570c; --rv:#6b4c9a; --sr:#8a6d2a; --om:#1d6e8a; --hap:#7a6a55; --lm:#5a7d0a; --ra:#8e3b8e; --am:#4c5a9a; --gl:#2f6f73; --gc:#2a64a0; --cp:#00838f; --ad:#8c5aa0; --fn:#9a4f1e; --mi:#5b6e8c; --es:#d1495b; --db:#8e2c48;
+  --mb:#c2571a; --pm:#1f5f8b; --rs:#7a3a96; --tm:#2a7a46; --ct:#b8860b; --cr:#c0262d; --fc:#2e7d32; --mm:#c71585; --sh:#8a5a1f; --ll:#b03a6e; --cc:#a3570c; --rv:#6b4c9a; --sr:#8a6d2a; --om:#1d6e8a; --hap:#7a6a55; --lm:#5a7d0a; --ra:#8e3b8e; --am:#4c5a9a; --gl:#2f6f73; --gc:#2a64a0; --cp:#00838f; --ad:#8c5aa0; --fn:#9a4f1e; --mi:#5b6e8c; --es:#d1495b;
   --display:"Roboto Condensed","Arial Narrow",Arial,sans-serif; --body:Roboto,Arial,sans-serif; --mono:"Roboto Condensed","Arial Narrow",Arial,sans-serif;
 }
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
   --bg:#141917; --panel:#1b211f; --ink:#e3e8e4; --muted:#98a39d; --rule:#2f3834; --grid:#3a4440; --road:#56615b; --parcel:#6c7771;
-  --accent:#7fd1c6; --brand:#0a534b; --brand-ink:#ffffff; --sand:#2a2622; --mb:#f08a4b; --pm:#6fb0dd; --rs:#c08ad8; --tm:#6cc48a; --ct:#e0b84a; --cr:#ff6b6b; --fc:#7fd48a; --mm:#ff7ad9; --sh:#d6a565; --ll:#e88bb4; --cc:#f0a660; --rv:#b89ae0; --sr:#d9b96a; --om:#6cc0e0; --hap:#c2ae8f; --lm:#a9cf55; --ra:#d99ad9; --am:#9eabe6; --gl:#7cc7c9; --gc:#8fb8e8; --cp:#5fd3dc; --ad:#c9a0dc; --fn:#e09a6a; --mi:#9fb3d6; --es:#f28b98; --db:#e892aa; color-scheme:dark}}
+  --accent:#7fd1c6; --brand:#0a534b; --brand-ink:#ffffff; --sand:#2a2622; --mb:#f08a4b; --pm:#6fb0dd; --rs:#c08ad8; --tm:#6cc48a; --ct:#e0b84a; --cr:#ff6b6b; --fc:#7fd48a; --mm:#ff7ad9; --sh:#d6a565; --ll:#e88bb4; --cc:#f0a660; --rv:#b89ae0; --sr:#d9b96a; --om:#6cc0e0; --hap:#c2ae8f; --lm:#a9cf55; --ra:#d99ad9; --am:#9eabe6; --gl:#7cc7c9; --gc:#8fb8e8; --cp:#5fd3dc; --ad:#c9a0dc; --fn:#e09a6a; --mi:#9fb3d6; --es:#f28b98; color-scheme:dark}}
 :root[data-theme="dark"]{
   --bg:#141917; --panel:#1b211f; --ink:#e3e8e4; --muted:#98a39d; --rule:#2f3834; --grid:#3a4440; --road:#56615b; --parcel:#6c7771;
-  --accent:#7fd1c6; --brand:#0a534b; --brand-ink:#ffffff; --sand:#2a2622; --mb:#f08a4b; --pm:#6fb0dd; --rs:#c08ad8; --tm:#6cc48a; --ct:#e0b84a; --cr:#ff6b6b; --fc:#7fd48a; --mm:#ff7ad9; --sh:#d6a565; --ll:#e88bb4; --cc:#f0a660; --rv:#b89ae0; --sr:#d9b96a; --om:#6cc0e0; --hap:#c2ae8f; --lm:#a9cf55; --ra:#d99ad9; --am:#9eabe6; --gl:#7cc7c9; --gc:#8fb8e8; --cp:#5fd3dc; --ad:#c9a0dc; --fn:#e09a6a; --mi:#9fb3d6; --es:#f28b98; --db:#e892aa; color-scheme:dark}
+  --accent:#7fd1c6; --brand:#0a534b; --brand-ink:#ffffff; --sand:#2a2622; --mb:#f08a4b; --pm:#6fb0dd; --rs:#c08ad8; --tm:#6cc48a; --ct:#e0b84a; --cr:#ff6b6b; --fc:#7fd48a; --mm:#ff7ad9; --sh:#d6a565; --ll:#e88bb4; --cc:#f0a660; --rv:#b89ae0; --sr:#d9b96a; --om:#6cc0e0; --hap:#c2ae8f; --lm:#a9cf55; --ra:#d99ad9; --am:#9eabe6; --gl:#7cc7c9; --gc:#8fb8e8; --cp:#5fd3dc; --ad:#c9a0dc; --fn:#e09a6a; --mi:#9fb3d6; --es:#f28b98; color-scheme:dark}
 html,body{height:100%}
 body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:14px}
 .app{display:grid;grid-template-columns:340px 1fr;height:100%}
@@ -187,7 +187,6 @@ const DEFS=[
  {key:"GLO Field Notes",id:"fn",file:"fn",label:"GLO Field Notes",tag:p=>`FN ${(p.VOLUME||"").replace(/^R\s*/,"")}-${String(p.PAGE||"").split("-")[0]}`,title:p=>`${p.TWP} · ${p.SURVEYOR||"?"} · ${p.YEAR||""}${p.SURV_TYPE?" · "+p.SURV_TYPE:""}`,on:true},
  {key:"Misc. Maps",id:"mi",file:"mi",label:"Misc. Maps",tag:p=>p.MAP_NUM?p.MAP_NUM.replace("HPSCANNER","Scan "):(p.MAP_TYPE==="Road file"?"Road file":(p.MAP_TYPE||"Misc")),title:p=>`${p.TITLE}${p.REC_DATE?" · "+p.REC_DATE:""}`,on:true},
  {key:"Easements",id:"es",file:"es",label:"Easements",tag:p=>p.DOC_NUM,title:p=>`${p.DOC_TYPE==="Easement"?"Easement":(p.DOC_TYPE||"Deed")}${p.PURPOSE?" · "+p.PURPOSE:""}${p.GRANTEE?" · "+p.GRANTEE:""}`,on:true},
- {key:"Deed Book Records",id:"db",file:"db",label:"Deed Book Records (1861–1915)",tag:p=>`${p.BOOK} p${p.PAGE}`,title:p=>`${p.CATEGORY} · ${p.PARTIES}`,on:true},
  {key:"GLO Land Records",id:"gl",file:"gl",label:"GLO Plats",tag:p=>`GLO ${p.TOWNSHIP} ${p.RANGE}${p.PLAT_NO&&p.PLAT_NO!=="0501"?" #"+(+p.PLAT_NO.slice(2)):""}`,title:p=>`${p.PLAT_TYPE} · ${(p.APPROVED||p.ACCEPTED||p.SURV_DATES||"").slice(0,4)} · Secs ${p.SECTIONS}`,on:true,outline:true},
 ];
 const LABELS={CATEGORY:"Category",PARTIES:"Parties",CHECK:"Checked at full resolution",SUMMARY:"Summary",PRECISION:"Position from",SOURCE:"Source",ADOPTED:"Adopted",DOC_NUM:"Document",VOL:"Volume",PURPOSE:"Purpose",GRANTEE:"Grantee",RELEVANCE:"Group",LOC_SRC:"Located by",PLACEMENT:"Placement",PAGES:"Pages",MAP_TYPE:"Type",BOOK:"Book",PAGE:"Page",PM_NUM:"Parcel map",RS_NUM:"Record of survey",TM_NUM:"Tract map",LLA_NUM:"LLA",CC_NUM:"Certificate",OM_NUM:"Official map",VERSIONS:"Voided sheets",DATE_FROM:"Earliest",DATE_TO:"Latest",RES_NUM:"Resolution",MAP_REF:"Map",REPORT_TYP:"Report",REP_DATE:"Report date",STREETS:"Streets",TRACT:"Tract",MERGER_NUM:"Merger",DOC_NUM:"Document",
@@ -197,7 +196,7 @@ const LABELS={CATEGORY:"Category",PARTIES:"Parties",CHECK:"Checked at full resol
   MM_NUM:"Monument",MON_TYPE:"Type",FILE_ID:"BLM file",COUNTY:"County",EST_DATE:"Established",CONN_SURV:"In connection with",VOL_REF:"Field notes",
   TWP:"Township",CARD_ID:"Card",N_LINES:"Survey lines",YR_FIRST:"Earliest",YR_LAST:"Latest",LINES_1:"Lines (surveyor · year · book-page)",LINES_2:"Lines (cont.)",PAGES:"Cards",
   VOLUME:"Volume",MAP_NUM:"Scan no.",YEAR:"Surveyed",SURV_TYPE:"Survey type",LINES:"Index card ref.",ROAD:"Road",FOLDER:"Archive folder",N_FILES:"Scans",DOC_TYPES:"Document types"};
-const ORDER={cr:0,fc:0.1,mm:0.2,lm:1,ra:1.1,ll:2,cc:2.2,rv:2.3,sr:2.4,om:2.45,hap:6.7,tm:3,pm:4,rs:5,mb:6,ct:7,sh:8,gl:10,gc:10.5,fn:10.3,mi:9,es:9.2,db:9.25,cp:2.5,ad:6.5};
+const ORDER={cr:0,fc:0.1,mm:0.2,lm:1,ra:1.1,ll:2,cc:2.2,rv:2.3,sr:2.4,om:2.45,hap:6.7,tm:3,pm:4,rs:5,mb:6,ct:7,sh:8,gl:10,gc:10.5,fn:10.3,mi:9,es:9.2,cp:2.5,ad:6.5};
 const LIST_MAX=400, LABEL_MAX=350, PARCEL_ZOOM=14, LABEL_ZOOM=15, SEC_ZOOM=12, APN_ZOOM=16;
 const getJSON=u=>fetch(u,{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error(u+" "+r.status);return r.json()});
 
@@ -334,7 +333,7 @@ map.fitBounds([[37.46,-119.65],[38.71,-117.83]]);
 
  // Shapefile downloads. Signed-in claude.ai viewers get the page's "downloads" capability and a zip built here from the
  // live data; everyone else gets the same zips from the public Google Drive "Shapefiles" folder (ids survive re-uploads).
- const SHPDL={ra:"1M3ugNuKVSBi4yWw3F1uOleSJbpG7JgNg",cr:"1VLSj_YOqPf5j1ctXyAHgZH-riUlpnALd",fc:"1XBugTV0UA-h6OjVhWU57bDUwFDD8ZrBD",mb:"1AT2e9eyO4WqQs3oajQ9y-jAW-hcJs9CU",pm:"1siOdbZhlCoeo-gDbgj8ehRLIQ2gRO0K7",rs:"1bly_2doqeJt7qidGf2q1ukoB6FemTfXT",tm:"1pofdr57wfTZVR6M4Ru8iw01859AxFk2r",ll:"1fXxgYxAIH9a0ZNI3uOrJzHZZLVnEOuur",cc:"1mgP6zzkNTaMUOfyLmSW1bISgJ9pc5sAr",rv:"1C-ZsIh3O86elTXbg6m1tF9qWbRop5vnS",sr:"1gWAbKIp5h-lnm_cyZ2RNz7X5H1oOZcGh",om:"1v-S69k5Bp8-UXl2K_QMS20l4nqh_xhg9",hap:"1ThPf5BqdJHBIz0tbZY2n4K3ZYOUpeZXF",lm:"1EAMzysn-O9XWX0Ki9nQ21RZV_heVylni",ct:"1HafY8mFqnE6kRVVvNF9SJ1G0uIJ6R0QU",sh:"1huQRTapWr1yKSnjvSxMEPmNyTbF3WGoM",cp:"1OkI2Lt310-z-_XjQelrfETA5zrzLvLgf",ad:"1B5QXckvXvH6ifkiqgpZOdF0hscQ1lgL_",gl:"1m6Q5x8JtrC6HJzZpPNfIbrXEyPqXgG16",mm:"1rg51wr4QUinsQoJ2Crzqv9SeRIKTaEs5",gc:"1hM0pW36wOCNLhe8vg4WWIuX4hDIA5qYb",fn:"1H38kMfANi9gDiq7bxxPJEzcvretmLgO8",mi:"1pDGLkrdpLk4rBQC5HD7_GmZ8XmiK5hV0",es:"1M0qpxiXWiJckHpWkvXKBljh3kYQs6VbW",db:"1kqb2LJM-go8GLIDtZG20XDBIpLKiXZMh"};
+ const SHPDL={ra:"1M3ugNuKVSBi4yWw3F1uOleSJbpG7JgNg",cr:"1VLSj_YOqPf5j1ctXyAHgZH-riUlpnALd",fc:"1XBugTV0UA-h6OjVhWU57bDUwFDD8ZrBD",mb:"1AT2e9eyO4WqQs3oajQ9y-jAW-hcJs9CU",pm:"1siOdbZhlCoeo-gDbgj8ehRLIQ2gRO0K7",rs:"1bly_2doqeJt7qidGf2q1ukoB6FemTfXT",tm:"1pofdr57wfTZVR6M4Ru8iw01859AxFk2r",ll:"1fXxgYxAIH9a0ZNI3uOrJzHZZLVnEOuur",cc:"1mgP6zzkNTaMUOfyLmSW1bISgJ9pc5sAr",rv:"1C-ZsIh3O86elTXbg6m1tF9qWbRop5vnS",sr:"1gWAbKIp5h-lnm_cyZ2RNz7X5H1oOZcGh",om:"1v-S69k5Bp8-UXl2K_QMS20l4nqh_xhg9",hap:"1ThPf5BqdJHBIz0tbZY2n4K3ZYOUpeZXF",lm:"1EAMzysn-O9XWX0Ki9nQ21RZV_heVylni",ct:"1HafY8mFqnE6kRVVvNF9SJ1G0uIJ6R0QU",sh:"1huQRTapWr1yKSnjvSxMEPmNyTbF3WGoM",cp:"1OkI2Lt310-z-_XjQelrfETA5zrzLvLgf",ad:"1B5QXckvXvH6ifkiqgpZOdF0hscQ1lgL_",gl:"1m6Q5x8JtrC6HJzZpPNfIbrXEyPqXgG16",mm:"1rg51wr4QUinsQoJ2Crzqv9SeRIKTaEs5",gc:"1hM0pW36wOCNLhe8vg4WWIuX4hDIA5qYb",fn:"1H38kMfANi9gDiq7bxxPJEzcvretmLgO8",mi:"1pDGLkrdpLk4rBQC5HD7_GmZ8XmiK5hV0",es:"1M0qpxiXWiJckHpWkvXKBljh3kYQs6VbW"};
  const SHP_FOLDER="https://drive.google.com/drive/folders/1VIvL-whLzKLkg46cCRZCw30_A48L7I7T";
  const driveDL=id=>`https://drive.google.com/uc?export=download&id=${encodeURIComponent(id)}`;
  let DL=null;
