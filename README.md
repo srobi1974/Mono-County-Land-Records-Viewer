@@ -16,6 +16,6 @@ Then open http://localhost:8000. It also works as a GitHub Pages site (Settings 
 
 ## Migration notes
 
-The page and data match the Claude artifact as of 2026-12-14 13:50 (artifact Version 170), including the Easements layer (the Deed Book Records items are now merged into Easements and Misc. Documents, formerly Misc. Maps). `data/parcels.json` holds 27,207 tax parcels with only APN, address, acres and legal description; owner and mailing fields are deliberately left out.
+The page and data match the Claude artifact as of 2026-12-14 17:45 (artifact Version 171), including the Easements layer (the Deed Book Records items are now merged into Easements and Misc. Documents, formerly Misc. Maps). `data/parcels.json` holds 27,207 tax parcels with only APN, address, acres and legal description; owner and mailing fields are deliberately left out.
 
 Imagery comes live from the USGS National Map orthoimagery tile service (`USGSImageryOnly`), so no image files are stored in this repo. The pre-cut aerial pictures used in the original artifact (`img/`, `data/imagery.json`) were dropped in favor of the tile layer.
